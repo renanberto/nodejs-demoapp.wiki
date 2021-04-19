@@ -37,8 +37,7 @@ jobs:
       name: "Docker build and publish"
       script:
         - make registry-login && make image && make push
-      on:
-        branch: master
+      if: branch = master
 ```
 
 [ This is the URL to access the dashboard on travis-ci.](https://www.travis-ci.com/github/renanberto/nodejs-demoapp)
